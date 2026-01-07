@@ -1,6 +1,6 @@
+use perm2oct::perm_to_octal;
 use std::env;
 use std::process;
-use perm2oct::perm_to_octal;
 
 fn print_help() {
     println!("Usage: perm2oct <permission-string>");
